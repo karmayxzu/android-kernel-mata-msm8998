@@ -617,4 +617,8 @@ unsigned long read_word_at_a_time(const void *addr)
  */
 #define prevent_tail_call_optimization()	mb()
 
+#ifndef __nocfi
+# define __nocfi
+#endif
+
 #endif /* __LINUX_COMPILER_H */
